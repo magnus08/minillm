@@ -1,0 +1,24 @@
+# Python / uv
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+
+# Artifacts generated during data prep, training, and evaluation
+data/
+checkpoints/
+runs/
+artifacts/
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
